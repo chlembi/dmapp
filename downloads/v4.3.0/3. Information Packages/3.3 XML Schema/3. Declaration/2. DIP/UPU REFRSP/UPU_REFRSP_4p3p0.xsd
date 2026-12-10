@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns="urn:wco:datamodel:WCO:UPU_REFRSP:4"
+    xmlns:xs="http://www.w3.org/2001/XMLSchema"
+    xmlns:ds="urn:wco:datamodel:WCO:UPU_REFRSP_DS:4"
+    targetNamespace="urn:wco:datamodel:WCO:UPU_REFRSP:4"
+    elementFormDefault="qualified">
+  <xs:import namespace="urn:wco:datamodel:WCO:UPU_REFRSP_DS:4" schemaLocation="UPU_REFRSP_4p3p0_urn_wco_datamodel_WCO_UPU_REFRSP_DS_4.xsd"/>
+  <xs:element name="UPU_REFRSP">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FunctionCode" type="ds:UPU_REFRSPFunctionCodeType" minOccurs="0"/>
+        <xs:element name="FunctionalReferenceID" type="ds:UPU_REFRSPFunctionalReferenceIDType" minOccurs="0"/>
+        <xs:element name="ID" type="ds:UPU_REFRSPIdentificationIDType" minOccurs="0"/>
+        <xs:element name="IssueDateTime" type="ds:UPU_REFRSPIssueDateTimeType" minOccurs="0"/>
+        <xs:element name="TypeCode" type="ds:UPU_REFRSPTypeCodeType" minOccurs="0"/>
+        <xs:element name="VersionID" type="ds:UPU_REFRSPVersionIDType" minOccurs="0"/>
+        <xs:element name="ReplyTypeCode" type="ds:UPU_REFRSPReplyTypeCodeType" minOccurs="0"/>
+        <xs:element name="PackageTypeCode" type="ds:UPU_REFRSPPackageTypeCodeType" minOccurs="0"/>
+        <xs:element name="AdditionalDocument" minOccurs="0" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="ID" type="ds:AdditionalDocumentIdentificationIDType" minOccurs="0"/>
+              <xs:element name="TypeCode" type="ds:AdditionalDocumentTypeCodeType" minOccurs="0"/>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="AdditionalInformation" minOccurs="0" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="StatementCode" type="ds:AdditionalInformationStatementCodeType" minOccurs="0"/>
+              <xs:element name="StatementDescription" type="ds:AdditionalInformationStatementDescriptionTextType" minOccurs="0"/>
+              <xs:element name="StatementTypeCode" type="ds:AdditionalInformationStatementTypeCodeType" minOccurs="0"/>
+              <xs:element name="Pointer" minOccurs="0" maxOccurs="unbounded">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="SequenceNumeric" type="ds:PointerSequenceNumericType" minOccurs="0"/>
+                    <xs:element name="Location" type="ds:PointerLocationTextType" minOccurs="0"/>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Control" minOccurs="0" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="TypeCode" type="ds:ControlTypeCodeType" minOccurs="0"/>
+              <xs:element name="Certifier" minOccurs="0" maxOccurs="unbounded">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="Name" type="ds:CertifierNameTextType" minOccurs="0"/>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+              <xs:element name="ControlResult" minOccurs="0" maxOccurs="unbounded">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="ID" type="ds:ControlResultIdentificationCodeType" minOccurs="0"/>
+                    <xs:element name="ExaminationImageBinaryObject" type="ds:ControlResultExaminationImageBinaryObjectType" minOccurs="0"/>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Status" minOccurs="0" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="ReleaseDateTime" type="ds:StatusReleaseDateTimeType" minOccurs="0"/>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

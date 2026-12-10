@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns="urn:wco:datamodel:WCO:CustomsBond:4"
+    xmlns:xs="http://www.w3.org/2001/XMLSchema"
+    xmlns:ds="urn:wco:datamodel:WCO:CustomsBond_DS:4"
+    targetNamespace="urn:wco:datamodel:WCO:CustomsBond:4"
+    elementFormDefault="qualified">
+  <xs:import namespace="urn:wco:datamodel:WCO:CustomsBond_DS:4" schemaLocation="CustomsBond_4p3p0_urn_wco_datamodel_WCO_CustomsBond_DS_4.xsd"/>
+  <xs:element name="LPCO">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FunctionCode" type="ds:LPCOFunctionCodeType" minOccurs="0"/>
+        <xs:element name="FunctionName" type="ds:LPCOFunctionNameTextType" minOccurs="0"/>
+        <xs:element name="FunctionalReferenceID" type="ds:LPCOFunctionalReferenceIDType" minOccurs="0"/>
+        <xs:element name="TypeCode" type="ds:LPCOTypeCodeType" minOccurs="0"/>
+        <xs:element name="UsageCode" type="ds:LPCOUsageCodeType" minOccurs="0"/>
+        <xs:element name="ObligationGuarantee" minOccurs="0" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="EffectiveDateTime" type="ds:ObligationGuaranteeEffectiveDateTimeType" minOccurs="0"/>
+              <xs:element name="ExpirationDateTime" type="ds:ObligationGuaranteeExpirationDateTimeType" minOccurs="0"/>
+              <xs:element name="IssueDateTime" type="ds:ObligationGuaranteeIssueDateTimeType" minOccurs="0"/>
+              <xs:element name="ValueAmount" type="ds:ObligationGuaranteeValueAmountType" minOccurs="0"/>
+              <xs:element name="ActivityTypeCode" type="ds:ObligationGuaranteeActivityTypeCodeType" minOccurs="0"/>
+              <xs:element name="ReferenceID" type="ds:ObligationGuaranteeReferenceIDType" minOccurs="0"/>
+              <xs:element name="AdditionalInformation" minOccurs="0" maxOccurs="unbounded">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="StatementCode" type="ds:AdditionalInformationStatementCodeType" minOccurs="0"/>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+              <xs:element name="AdditionalDocument" minOccurs="0" maxOccurs="unbounded">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="CategoryCode" type="ds:AdditionalDocumentCategoryCodeType" minOccurs="0"/>
+                    <xs:element name="ID" type="ds:AdditionalDocumentIdentificationIDType" minOccurs="0"/>
+                    <xs:element name="TypeCode" type="ds:AdditionalDocumentTypeCodeType" minOccurs="0"/>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+              <xs:element name="Principal" minOccurs="0" maxOccurs="unbounded">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="Name" type="ds:PrincipalNameTextType" minOccurs="0"/>
+                    <xs:element name="ID" type="ds:PrincipalIdentificationIDType" minOccurs="0"/>
+                    <xs:element name="RoleCode" type="ds:PrincipalRoleCodeType" minOccurs="0"/>
+                    <xs:element name="RiderActionCode" type="ds:PrincipalRiderActionCodeType" minOccurs="0"/>
+                    <xs:element name="AddDateTime" type="ds:PrincipalAddDateTimeType" minOccurs="0"/>
+                    <xs:element name="DeleteDateTime" type="ds:PrincipalDeleteDateTimeType" minOccurs="0"/>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+              <xs:element name="NotifyParty" minOccurs="0" maxOccurs="unbounded">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="ID" type="ds:NotifyPartyIdentificationIDType" minOccurs="0"/>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+              <xs:element name="Surety" minOccurs="0" maxOccurs="unbounded">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="Name" type="ds:SuretyNameTextType" minOccurs="0"/>
+                    <xs:element name="ID" type="ds:SuretyIdentificationIDType" minOccurs="0"/>
+                    <xs:element name="RoleCode" type="ds:SuretyRoleCodeType" minOccurs="0"/>
+                    <xs:element name="LiabilityAmount" type="ds:SuretyLiabilityAmountType" minOccurs="0"/>
+                    <xs:element name="Agent" minOccurs="0" maxOccurs="unbounded">
+                      <xs:complexType>
+                        <xs:sequence>
+                          <xs:element name="ID" type="ds:AgentIdentificationIDType" minOccurs="0"/>
+                        </xs:sequence>
+                      </xs:complexType>
+                    </xs:element>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

@@ -1,0 +1,317 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns="urn:wco:datamodel:WCO:BRI:4"
+    xmlns:xs="http://www.w3.org/2001/XMLSchema"
+    xmlns:ds="urn:wco:datamodel:WCO:BRI_DS:4"
+    targetNamespace="urn:wco:datamodel:WCO:BRI:4"
+    elementFormDefault="qualified">
+  <xs:import namespace="urn:wco:datamodel:WCO:BRI_DS:4" schemaLocation="BRI_4p3p0_urn_wco_datamodel_WCO_BRI_DS_4.xsd"/>
+  <xs:element name="Declaration">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FunctionCode" type="ds:DeclarationFunctionCodeType"/>
+        <xs:element name="FunctionalReferenceID" type="ds:DeclarationFunctionalReferenceIDType"/>
+        <xs:element name="ID" type="ds:DeclarationIdentificationIDType" minOccurs="0"/>
+        <xs:element name="TypeCode" type="ds:DeclarationTypeCodeType"/>
+        <xs:element name="Submitter">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Name" type="ds:SubmitterNameTextType"/>
+              <xs:element name="RoleCode" type="ds:SubmitterRoleCodeType"/>
+              <xs:element name="Contact" minOccurs="0">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="Name" type="ds:ContactNameTextType"/>
+                    <xs:element name="Communication" maxOccurs="unbounded">
+                      <xs:complexType>
+                        <xs:sequence>
+                          <xs:element name="ID" type="ds:CommunicationIdentificationIDType"/>
+                          <xs:element name="TypeCode" type="ds:CommunicationTypeCodeType"/>
+                        </xs:sequence>
+                      </xs:complexType>
+                    </xs:element>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="BorderTransportMeans">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Name" type="ds:BorderTransportMeansNameTextType"/>
+              <xs:element name="ID" type="ds:BorderTransportMeansIdentificationIDType"/>
+              <xs:element name="TypeCode" type="ds:BorderTransportMeansTypeCodeType"/>
+              <xs:element name="JourneyID" type="ds:BorderTransportMeansJourneyIDType" minOccurs="0"/>
+              <xs:element name="ArrivalLocation">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="Name" type="ds:ArrivalLocationNameTextType" minOccurs="0"/>
+                    <xs:element name="ID" type="ds:ArrivalLocationIdentificationIDType" minOccurs="0"/>
+                    <xs:element name="ActualIndicator" type="ds:ArrivalLocationActualIndicatorType"/>
+                    <xs:element name="ArrivalDateTime" type="ds:ArrivalLocationArrivalDateTimeType"/>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+              <xs:element name="DepartureLocation">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="Name" type="ds:DepartureLocationNameTextType" minOccurs="0"/>
+                    <xs:element name="ID" type="ds:DepartureLocationIdentificationIDType" minOccurs="0"/>
+                    <xs:element name="DepartureDateTime" type="ds:DepartureLocationDepartureDateTimeType"/>
+                    <xs:element name="ActualIndicator" type="ds:DepartureLocationActualIndicatorType"/>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+              <xs:element name="Itinerary" maxOccurs="unbounded">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="Name" type="ds:ItineraryNameTextType" minOccurs="0"/>
+                    <xs:element name="ID" type="ds:ItineraryIdentificationIDType" minOccurs="0"/>
+                    <xs:element name="SequenceNumeric" type="ds:ItinerarySequenceNumericType"/>
+                    <xs:element name="ArrivalDateTime" type="ds:ItineraryArrivalDateTimeType"/>
+                    <xs:element name="DepartureDateTime" type="ds:ItineraryDepartureDateTimeType"/>
+                    <xs:element name="FunctionCode" type="ds:ItineraryFunctionCodeType"/>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+              <xs:element name="Reservation" maxOccurs="unbounded">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="BookingDateTime" type="ds:ReservationBookingDateTimeType"/>
+                    <xs:element name="PNRID" type="ds:ReservationPNRIDType" minOccurs="0"/>
+                    <xs:element name="SeatID" type="ds:ReservationSeatIDType" minOccurs="0"/>
+                    <xs:element name="TravelGroupName" type="ds:ReservationTravelGroupNameTextType" minOccurs="0"/>
+                    <xs:element name="Cabin" minOccurs="0" maxOccurs="unbounded">
+                      <xs:complexType>
+                        <xs:sequence>
+                          <xs:element name="SequenceNumeric" type="ds:CabinSequenceNumericType"/>
+                          <xs:element name="ID" type="ds:CabinIdentificationIDType"/>
+                          <xs:element name="TypeID" type="ds:CabinTypeIDType"/>
+                        </xs:sequence>
+                      </xs:complexType>
+                    </xs:element>
+                    <xs:element name="DisembarkationLocation">
+                      <xs:complexType>
+                        <xs:sequence>
+                          <xs:element name="Name" type="ds:DisembarkationLocationNameTextType" minOccurs="0"/>
+                          <xs:element name="ID" type="ds:DisembarkationLocationIdentificationIDType" minOccurs="0"/>
+                          <xs:element name="DisembarkationDateTime" type="ds:DisembarkationLocationDisembarkationDateTimeType"/>
+                        </xs:sequence>
+                      </xs:complexType>
+                    </xs:element>
+                    <xs:element name="EmbarkationLocation">
+                      <xs:complexType>
+                        <xs:sequence>
+                          <xs:element name="Name" type="ds:EmbarkationLocationNameTextType" minOccurs="0"/>
+                          <xs:element name="ID" type="ds:EmbarkationLocationIdentificationIDType" minOccurs="0"/>
+                          <xs:element name="EmbarkationDateTime" type="ds:EmbarkationLocationEmbarkationDateTimeType"/>
+                        </xs:sequence>
+                      </xs:complexType>
+                    </xs:element>
+                    <xs:element name="Itinerary" maxOccurs="unbounded">
+                      <xs:complexType>
+                        <xs:sequence>
+                          <xs:element name="Name" type="ds:ItineraryNameTextType" minOccurs="0"/>
+                          <xs:element name="ID" type="ds:ItineraryIdentificationIDType" minOccurs="0"/>
+                          <xs:element name="SequenceNumeric" type="ds:ItinerarySequenceNumericType"/>
+                          <xs:element name="ArrivalDateTime" type="ds:ItineraryArrivalDateTimeType"/>
+                          <xs:element name="DepartureDateTime" type="ds:ItineraryDepartureDateTimeType"/>
+                          <xs:element name="FunctionCode" type="ds:ItineraryFunctionCodeType"/>
+                        </xs:sequence>
+                      </xs:complexType>
+                    </xs:element>
+                    <xs:element name="Payment" minOccurs="0">
+                      <xs:complexType>
+                        <xs:sequence>
+                          <xs:element name="TypeCode" type="ds:PaymentTypeCodeType" minOccurs="0"/>
+                          <xs:element name="MethodCode" type="ds:PaymentMethodCodeType"/>
+                          <xs:element name="PaymentAmount" type="ds:PaymentPaymentAmountType"/>
+                          <xs:element name="Address" minOccurs="0">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element name="CityName" type="ds:AddressCityNameTextType"/>
+                                <xs:element name="CountryCode" type="ds:AddressCountryCodeType"/>
+                                <xs:element name="Line" type="ds:AddressLineTextType"/>
+                                <xs:element name="PostcodeID" type="ds:AddressPostcodeIDType"/>
+                              </xs:sequence>
+                            </xs:complexType>
+                          </xs:element>
+                          <xs:element name="FinancialCard" minOccurs="0">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element name="ExpirationDateTime" type="ds:FinancialCardExpirationDateTimeType"/>
+                                <xs:element name="HolderName" type="ds:FinancialCardHolderNameTextType"/>
+                                <xs:element name="ID" type="ds:FinancialCardIdentificationIDType"/>
+                              </xs:sequence>
+                            </xs:complexType>
+                          </xs:element>
+                        </xs:sequence>
+                      </xs:complexType>
+                    </xs:element>
+                    <xs:element name="PersonOnBoard" maxOccurs="unbounded">
+                      <xs:complexType>
+                        <xs:sequence>
+                          <xs:element name="ID" type="ds:PersonOnBoardIdentificationIDType" minOccurs="0"/>
+                          <xs:element name="SequenceNumeric" type="ds:PersonOnBoardSequenceNumericType"/>
+                          <xs:element name="AdditionalInformation" minOccurs="0" maxOccurs="unbounded">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element name="SequenceNumeric" type="ds:AdditionalInformationSequenceNumericType"/>
+                                <xs:element name="StatementDescription" type="ds:AdditionalInformationStatementDescriptionTextType"/>
+                                <xs:element name="StatementTypeCode" type="ds:AdditionalInformationStatementTypeCodeType"/>
+                              </xs:sequence>
+                            </xs:complexType>
+                          </xs:element>
+                          <xs:element name="Address" minOccurs="0" maxOccurs="unbounded">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element name="CityName" type="ds:AddressCityNameTextType"/>
+                                <xs:element name="CountryCode" type="ds:AddressCountryCodeType"/>
+                                <xs:element name="Line" type="ds:AddressLineTextType"/>
+                                <xs:element name="PostcodeID" type="ds:AddressPostcodeIDType"/>
+                              </xs:sequence>
+                            </xs:complexType>
+                          </xs:element>
+                          <xs:element name="Communication" minOccurs="0" maxOccurs="unbounded">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element name="ID" type="ds:CommunicationIdentificationIDType"/>
+                                <xs:element name="TypeCode" type="ds:CommunicationTypeCodeType"/>
+                              </xs:sequence>
+                            </xs:complexType>
+                          </xs:element>
+                          <xs:element name="ConnectionTransportMeans" minOccurs="0" maxOccurs="unbounded">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element name="Name" type="ds:ConnectionTransportMeansNameTextType"/>
+                                <xs:element name="ModeCode" type="ds:ConnectionTransportMeansModeCodeType"/>
+                                <xs:element name="SequenceNumeric" type="ds:ConnectionTransportMeansSequenceNumericType"/>
+                                <xs:element name="BookingReferenceID" type="ds:ConnectionTransportMeansBookingReferenceIDType" minOccurs="0"/>
+                                <xs:element name="TravelClassCode" type="ds:ConnectionTransportMeansTravelClassCodeType" minOccurs="0"/>
+                                <xs:element name="DirectionCode" type="ds:ConnectionTransportMeansDirectionCodeType"/>
+                                <xs:element name="ArrivalLocation">
+                                  <xs:complexType>
+                                    <xs:sequence>
+                                      <xs:element name="Name" type="ds:ArrivalLocationNameTextType" minOccurs="0"/>
+                                      <xs:element name="ID" type="ds:ArrivalLocationIdentificationIDType" minOccurs="0"/>
+                                      <xs:element name="ArrivalDateTime" type="ds:ArrivalLocationArrivalDateTimeType"/>
+                                    </xs:sequence>
+                                  </xs:complexType>
+                                </xs:element>
+                                <xs:element name="DepartureLocation">
+                                  <xs:complexType>
+                                    <xs:sequence>
+                                      <xs:element name="Name" type="ds:DepartureLocationNameTextType" minOccurs="0"/>
+                                      <xs:element name="ID" type="ds:DepartureLocationIdentificationIDType" minOccurs="0"/>
+                                      <xs:element name="DepartureDateTime" type="ds:DepartureLocationDepartureDateTimeType"/>
+                                    </xs:sequence>
+                                  </xs:complexType>
+                                </xs:element>
+                              </xs:sequence>
+                            </xs:complexType>
+                          </xs:element>
+                          <xs:element name="LoyaltyProgram" minOccurs="0">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element name="EntitlementsDescription" type="ds:LoyaltyProgramEntitlementsDescriptionTextType" minOccurs="0"/>
+                                <xs:element name="ID" type="ds:LoyaltyProgramIdentificationIDType"/>
+                                <xs:element name="RedemptionsDescription" type="ds:LoyaltyProgramRedemptionsDescriptionTextType" minOccurs="0"/>
+                                <xs:element name="StatusDescription" type="ds:LoyaltyProgramStatusDescriptionTextType"/>
+                              </xs:sequence>
+                            </xs:complexType>
+                          </xs:element>
+                          <xs:element name="PersonData">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element name="FamilyName" type="ds:PersonDataFamilyNameTextType"/>
+                                <xs:element name="GivenName" type="ds:PersonDataGivenNameTextType"/>
+                                <xs:element name="NationalityCode" type="ds:PersonDataNationalityCodeType"/>
+                                <xs:element name="BirthDateTime" type="ds:PersonDataBirthDateTimeType"/>
+                                <xs:element name="BirthPlace" type="ds:PersonDataBirthPlaceTextType" minOccurs="0"/>
+                                <xs:element name="GenderCode" type="ds:PersonDataGenderCodeType"/>
+                              </xs:sequence>
+                            </xs:complexType>
+                          </xs:element>
+                          <xs:element name="Ticket">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element name="ID" type="ds:TicketIdentificationIDType"/>
+                                <xs:element name="FareTypeDescription" type="ds:TicketFareTypeDescriptionTextType" minOccurs="0"/>
+                              </xs:sequence>
+                            </xs:complexType>
+                          </xs:element>
+                          <xs:element name="TravelDocument" maxOccurs="unbounded">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element name="ExpirationDateTime" type="ds:TravelDocumentExpirationDateTimeType"/>
+                                <xs:element name="ID" type="ds:TravelDocumentIdentificationIDType"/>
+                                <xs:element name="IssueDateTime" type="ds:TravelDocumentIssueDateTimeType" minOccurs="0"/>
+                                <xs:element name="IssueLocationID" type="ds:TravelDocumentIssueLocationIDType" minOccurs="0"/>
+                                <xs:element name="IssueLocationName" type="ds:TravelDocumentIssueLocationNameTextType" minOccurs="0"/>
+                                <xs:element name="IssuingPartyID" type="ds:TravelDocumentIssuingPartyIDType" minOccurs="0"/>
+                                <xs:element name="TypeCode" type="ds:TravelDocumentTypeCodeType"/>
+                                <xs:element name="ValidityDurationQuantity" type="ds:TravelDocumentValidityDurationQuantityType" minOccurs="0"/>
+                              </xs:sequence>
+                            </xs:complexType>
+                          </xs:element>
+                        </xs:sequence>
+                      </xs:complexType>
+                    </xs:element>
+                    <xs:element name="TotalPersons" minOccurs="0">
+                      <xs:complexType>
+                        <xs:sequence>
+                          <xs:element name="QuantityQuantity" type="ds:TotalPersonsQuantityQuantityType"/>
+                        </xs:sequence>
+                      </xs:complexType>
+                    </xs:element>
+                    <xs:element name="TravelAgency" minOccurs="0">
+                      <xs:complexType>
+                        <xs:sequence>
+                          <xs:element name="Name" type="ds:TravelAgencyNameTextType"/>
+                          <xs:element name="ID" type="ds:TravelAgencyIdentificationIDType" minOccurs="0"/>
+                          <xs:element name="RoleCode" type="ds:TravelAgencyRoleCodeType" minOccurs="0"/>
+                          <xs:element name="Address" minOccurs="0">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element name="CityName" type="ds:AddressCityNameTextType"/>
+                                <xs:element name="CountryCode" type="ds:AddressCountryCodeType"/>
+                                <xs:element name="Line" type="ds:AddressLineTextType"/>
+                                <xs:element name="PostcodeID" type="ds:AddressPostcodeIDType"/>
+                              </xs:sequence>
+                            </xs:complexType>
+                          </xs:element>
+                          <xs:element name="Contact" minOccurs="0">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element name="Name" type="ds:ContactNameTextType"/>
+                                <xs:element name="Communication" maxOccurs="unbounded">
+                                  <xs:complexType>
+                                    <xs:sequence>
+                                      <xs:element name="ID" type="ds:CommunicationIdentificationIDType"/>
+                                      <xs:element name="TypeCode" type="ds:CommunicationTypeCodeType"/>
+                                    </xs:sequence>
+                                  </xs:complexType>
+                                </xs:element>
+                              </xs:sequence>
+                            </xs:complexType>
+                          </xs:element>
+                        </xs:sequence>
+                      </xs:complexType>
+                    </xs:element>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Carrier" minOccurs="0" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Name" type="ds:CarrierNameTextType"/>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns="urn:wco:datamodel:WCO:UPU_CUSRSP:4"
+    xmlns:xs="http://www.w3.org/2001/XMLSchema"
+    xmlns:ds="urn:wco:datamodel:WCO:UPU_CUSRSP_DS:4"
+    targetNamespace="urn:wco:datamodel:WCO:UPU_CUSRSP:4"
+    elementFormDefault="qualified">
+  <xs:import namespace="urn:wco:datamodel:WCO:UPU_CUSRSP_DS:4" schemaLocation="UPU_CUSRSP_4p3p0_urn_wco_datamodel_WCO_UPU_CUSRSP_DS_4.xsd"/>
+  <xs:element name="Response">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="FunctionalReferenceID" type="ds:ResponseFunctionalReferenceIDType" minOccurs="0"/>
+        <xs:element name="PackageTypeCode" type="ds:ResponsePackageTypeCodeType" minOccurs="0"/>
+        <xs:element name="AdditionalInformation" minOccurs="0" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="StatementCode" type="ds:AdditionalInformationStatementCodeType" minOccurs="0"/>
+              <xs:element name="StatementDescription" type="ds:AdditionalInformationStatementDescriptionTextType" minOccurs="0"/>
+              <xs:element name="StatementTypeCode" type="ds:AdditionalInformationStatementTypeCodeType" minOccurs="0"/>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="AEOProgramProfile" minOccurs="0" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="CountryCode" type="ds:AEOProgramProfileCountryCodeType" minOccurs="0"/>
+              <xs:element name="CountryAgencyName" type="ds:AEOProgramProfileCountryAgencyNameTextType" minOccurs="0"/>
+              <xs:element name="ProgramName" type="ds:AEOProgramProfileProgramNameTextType" minOccurs="0"/>
+              <xs:element name="MembersQuantity" type="ds:AEOProgramProfileMembersQuantityType" minOccurs="0"/>
+              <xs:element name="EstablishedYearDateTime" type="ds:AEOProgramProfileEstablishedYearDateTimeType" minOccurs="0"/>
+              <xs:element name="TypeCode" type="ds:AEOProgramProfileTypeCodeType" minOccurs="0"/>
+              <xs:element name="Communication" minOccurs="0" maxOccurs="unbounded">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="ID" type="ds:CommunicationIdentificationIDType" minOccurs="0"/>
+                    <xs:element name="TypeCode" type="ds:CommunicationTypeCodeType" minOccurs="0"/>
+                    <xs:element name="Name" type="ds:CommunicationNameTextType" minOccurs="0"/>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+              <xs:element name="TradeRole" minOccurs="0" maxOccurs="unbounded">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="RoleCode" type="ds:TradeRoleRoleCodeType" minOccurs="0"/>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+              <xs:element name="Contact" minOccurs="0" maxOccurs="unbounded">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="Name" type="ds:ContactNameTextType" minOccurs="0"/>
+                    <xs:element name="Communication" minOccurs="0" maxOccurs="unbounded">
+                      <xs:complexType>
+                        <xs:sequence>
+                          <xs:element name="ID" type="ds:CommunicationIdentificationIDType" minOccurs="0"/>
+                          <xs:element name="TypeCode" type="ds:CommunicationTypeCodeType" minOccurs="0"/>
+                        </xs:sequence>
+                      </xs:complexType>
+                    </xs:element>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+              <xs:element name="ProgramPartnerProfile" minOccurs="0" maxOccurs="unbounded">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="TypeCode" type="ds:ProgramPartnerProfileTypeCodeType" minOccurs="0"/>
+                    <xs:element name="CountryCode" type="ds:ProgramPartnerProfileCountryCodeType" minOccurs="0"/>
+                    <xs:element name="AgencyName" type="ds:ProgramPartnerProfileAgencyNameTextType" minOccurs="0"/>
+                    <xs:element name="ProgramName" type="ds:ProgramPartnerProfileProgramNameTextType" minOccurs="0"/>
+                    <xs:element name="SignedDateTime" type="ds:ProgramPartnerProfileSignedDateTimeType" minOccurs="0"/>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Control" minOccurs="0" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="TypeCode" type="ds:ControlTypeCodeType" minOccurs="0"/>
+              <xs:element name="ControlResult" minOccurs="0" maxOccurs="unbounded">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="ID" type="ds:ControlResultIdentificationCodeType" minOccurs="0"/>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="TransitPrincipal" minOccurs="0" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Name" type="ds:TransitPrincipalNameTextType" minOccurs="0"/>
+              <xs:element name="ID" type="ds:TransitPrincipalIdentificationIDType" minOccurs="0"/>
+              <xs:element name="Address" minOccurs="0" maxOccurs="unbounded">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="CityName" type="ds:AddressCityNameTextType" minOccurs="0"/>
+                    <xs:element name="CountryCode" type="ds:AddressCountryCodeType" minOccurs="0"/>
+                    <xs:element name="Line" type="ds:AddressLineTextType" minOccurs="0"/>
+                    <xs:element name="PostcodeID" type="ds:AddressPostcodeIDType" minOccurs="0"/>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+              <xs:element name="AdditionalIdentifier" minOccurs="0" maxOccurs="unbounded">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="SequenceNumeric" type="ds:AdditionalIdentifierSequenceNumericType" minOccurs="0"/>
+                    <xs:element name="ID" type="ds:AdditionalIdentifierIdentificationIDType" minOccurs="0"/>
+                    <xs:element name="IdentificationIssuingCountryCode" type="ds:AdditionalIdentifierIdentificationIssuingCountryCodeType" minOccurs="0"/>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+              <xs:element name="Authorization" minOccurs="0" maxOccurs="unbounded">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="StatusCode" type="ds:AuthorizationStatusCodeType" minOccurs="0"/>
+                    <xs:element name="AuthorizationWithdrawal" minOccurs="0" maxOccurs="unbounded">
+                      <xs:complexType>
+                        <xs:sequence>
+                          <xs:element name="EffectiveDateTime" type="ds:AuthorizationWithdrawalEffectiveDateTimeType" minOccurs="0"/>
+                          <xs:element name="ExpirationDateTime" type="ds:AuthorizationWithdrawalExpirationDateTimeType" minOccurs="0"/>
+                        </xs:sequence>
+                      </xs:complexType>
+                    </xs:element>
+                    <xs:element name="Exclusion" minOccurs="0" maxOccurs="unbounded">
+                      <xs:complexType>
+                        <xs:sequence>
+                          <xs:element name="EffectiveDateTime" type="ds:ExclusionEffectiveDateTimeType" minOccurs="0"/>
+                          <xs:element name="ExpirationDateTime" type="ds:ExclusionExpirationDateTimeType" minOccurs="0"/>
+                          <xs:element name="CountryCode" type="ds:ExclusionCountryCodeType" minOccurs="0"/>
+                        </xs:sequence>
+                      </xs:complexType>
+                    </xs:element>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Status" minOccurs="0" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="ReleaseDateTime" type="ds:StatusReleaseDateTimeType" minOccurs="0"/>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="CUSITM" minOccurs="0">
+          <xs:complexType/>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>
