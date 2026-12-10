@@ -2,7 +2,7 @@
 %ìåãû ReportLab Generated PDF document (opensource)
 1 0 obj
 <<
-/F1 2 0 R /F2 5 0 R /F3 6 0 R
+/F1 2 0 R /F2 5 0 R /F3 8 0 R
 >>
 endobj
 2 0 obj
@@ -33,18 +33,32 @@ endobj
 endobj
 6 0 obj
 <<
-/BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding /Name /F3 /Subtype /Type1 /Type /Font
+/A <<
+/S /URI /Type /Action /URI (https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/facilitation/instruments-and-tools/tools/data-model/datamodel_maintenance_procedure.pdf?la=en)
+>> /Border [ 0 0 0 ] /Rect [ 289.222 664.6898 448.4185 674.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 7 0 obj
-<</Type /Encoding /Differences [24 /breve /caron /circumflex /dotaccent /hungarumlaut /ogonek /ring /tilde 39 /quotesingle 96 /grave 128 /bullet /dagger /daggerdbl /ellipsis /emdash /endash /florin /fraction /guilsinglleft /guilsinglright /minus /perthousand /quotedblbase /quotedblleft /quotedblright /quoteleft /quoteright /quotesinglbase /trademark /fi /fl /Lslash /OE /Scaron /Ydieresis /Zcaron /dotlessi /lslash /oe /scaron /zcaron 160 /Euro 164 /currency 166 /brokenbar 168 /dieresis /copyright /ordfeminine 172 /logicalnot /.notdef /registered /macron /degree /plusminus /twosuperior /threesuperior /acute /mu 183 /periodcentered /cedilla /onesuperior /ordmasculine 188 /onequarter /onehalf /threequarters 192 /Agrave /Aacute /Acircumflex /Atilde /Adieresis /Aring /AE /Ccedilla /Egrave /Eacute /Ecircumflex /Edieresis /Igrave /Iacute /Icircumflex /Idieresis /Eth /Ntilde /Ograve /Oacute /Ocircumflex /Otilde /Odieresis /multiply /Oslash /Ugrave /Uacute /Ucircumflex /Udieresis /Yacute /Thorn /germandbls /agrave /aacute /acircumflex /atilde /adieresis /aring /ae /ccedilla /egrave /eacute /ecircumflex /edieresis /igrave /iacute /icircumflex /idieresis /eth /ntilde /ograve /oacute /ocircumflex /otilde /odieresis /divide /oslash /ugrave /uacute /ucircumflex /udieresis /yacute /thorn /ydieresis]>>
+<<
+/A <<
+/S /URI /Type /Action /URI (https://www.wcoomd.org/datamodel)
+>> /Border [ 0 0 0 ] /Rect [ 107.356 653.6898 216.4705 663.8898 ] /Subtype /Link /Type /Annot
+>>
 endobj
 8 0 obj
-<< /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 7 0 R >>
+<<
+/BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding /Name /F3 /Subtype /Type1 /Type /Font
+>>
 endobj
 9 0 obj
+<</Type /Encoding /Differences [24 /breve /caron /circumflex /dotaccent /hungarumlaut /ogonek /ring /tilde 39 /quotesingle 96 /grave 128 /bullet /dagger /daggerdbl /ellipsis /emdash /endash /florin /fraction /guilsinglleft /guilsinglright /minus /perthousand /quotedblbase /quotedblleft /quotedblright /quoteleft /quoteright /quotesinglbase /trademark /fi /fl /Lslash /OE /Scaron /Ydieresis /Zcaron /dotlessi /lslash /oe /scaron /zcaron 160 /Euro 164 /currency 166 /brokenbar 168 /dieresis /copyright /ordfeminine 172 /logicalnot /.notdef /registered /macron /degree /plusminus /twosuperior /threesuperior /acute /mu 183 /periodcentered /cedilla /onesuperior /ordmasculine 188 /onequarter /onehalf /threequarters 192 /Agrave /Aacute /Acircumflex /Atilde /Adieresis /Aring /AE /Ccedilla /Egrave /Eacute /Ecircumflex /Edieresis /Igrave /Iacute /Icircumflex /Idieresis /Eth /Ntilde /Ograve /Oacute /Ocircumflex /Otilde /Odieresis /multiply /Oslash /Ugrave /Uacute /Ucircumflex /Udieresis /Yacute /Thorn /germandbls /agrave /aacute /acircumflex /atilde /adieresis /aring /ae /ccedilla /egrave /eacute /ecircumflex /edieresis /igrave /iacute /icircumflex /idieresis /eth /ntilde /ograve /oacute /ocircumflex /otilde /odieresis /divide /oslash /ugrave /uacute /ucircumflex /udieresis /yacute /thorn /ydieresis]>>
+endobj
+10 0 obj
+<< /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 9 0 R >>
+endobj
+11 0 obj
 <<
-/BBox [ 0 0 339.2756 24 ] /Filter [ /FlateDecode ] /FormType 1 /Length 92 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 8 0 R>> >> 
+/BBox [ 0 0 339.2756 24 ] /Filter [ /FlateDecode ] /FormType 1 /Length 92 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 10 0 R>> >> 
   /Subtype /Form /Type /XObject
 >>
 stream
@@ -57,24 +71,24 @@ E©\i\˙!
 NæŒ
 \Ö¯UÜsÂq(ÄåsÁ
 ‰rıuÊ m^£endstream
-endobj
-10 0 obj
-<<
-/AP <<
-/N 9 0 R
->> /DA (/Helv 9 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx /Ff 0 
-  /MK <<
-/BG [ .968627 .980392 .988235 ]
->> /MaxLen 100 /P 38 0 R /Rect [ 203 603.8898 542.2756 627.8898 ] /Subtype /Widget /T (wco_log) 
-  /TU (Assigned by the WCO) /Type /Annot /V ()
->>
-endobj
-11 0 obj
-<< /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 7 0 R >>
 endobj
 12 0 obj
 <<
-/BBox [ 0 0 339.2756 24 ] /Filter [ /FlateDecode ] /FormType 1 /Length 92 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 11 0 R>> >> 
+/AP <<
+/N 11 0 R
+>> /DA (/Helv 9 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx /Ff 0 
+  /MK <<
+/BG [ .968627 .980392 .988235 ]
+>> /MaxLen 100 /P 40 0 R /Rect [ 203 591.8898 542.2756 615.8898 ] /Subtype /Widget /T (wco_log) 
+  /TU (Assigned by the WCO) /Type /Annot /V ()
+>>
+endobj
+13 0 obj
+<< /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 9 0 R >>
+endobj
+14 0 obj
+<<
+/BBox [ 0 0 339.2756 24 ] /Filter [ /FlateDecode ] /FormType 1 /Length 92 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 13 0 R>> >> 
   /Subtype /Form /Type /XObject
 >>
 stream
@@ -88,161 +102,161 @@ NæŒ
 \Ö¯UÜsÂq(ÄåsÁ
 ‰rıuÊ m^£endstream
 endobj
-13 0 obj
+15 0 obj
 <<
 /AP <<
-/N 12 0 R
+/N 14 0 R
 >> /DA (/Helv 9 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx /Ff 0 
   /MK <<
 /BG [ .968627 .980392 .988235 ]
->> /MaxLen 100 /P 38 0 R /Rect [ 203 573.8898 542.2756 597.8898 ] /Subtype /Widget /T (wco_date) 
+>> /MaxLen 100 /P 40 0 R /Rect [ 203 561.8898 542.2756 585.8898 ] /Subtype /Widget /T (wco_date) 
   /TU (Assigned by the WCO \(YYYY-MM-DD\)) /Type /Annot /V ()
 >>
 endobj
-14 0 obj
-<< /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 7 0 R >>
+16 0 obj
+<< /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 9 0 R >>
 endobj
-15 0 obj
+17 0 obj
 <<
-/BBox [ 0 0 339.2756 18 ] /Filter [ /FlateDecode ] /FormType 1 /Length 91 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 14 0 R>> >> 
+/BBox [ 0 0 339.2756 18 ] /Filter [ /FlateDecode ] /FormType 1 /Length 91 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 16 0 R>> >> 
   /Subtype /Form /Type /XObject
 >>
 stream
 xú}Ã±	Ä@D—|™ò
 Œ›;VwSEå.+P3A#À0˙…„ßhΩÕS∏î»_=„}@(,%RÓÃBÃT]’®Œ{√éfyÿ◊Å∏˛Âä¬o7a∆Xºnd©endstream
-endobj
-16 0 obj
-<<
-/AP <<
-/N 15 0 R
->> /DA (/Helv 9 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx /Ff 0 
-  /MK <<
-/BG [ .968627 .980392 .988235 ]
->> /MaxLen 100 /P 38 0 R /Rect [ 203 549.8898 542.2756 567.8898 ] /Subtype /Widget /T (user_ref) 
-  /TU (Reference allocated by the Originator) /Type /Annot /V ()
->>
-endobj
-17 0 obj
-<< /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 7 0 R >>
 endobj
 18 0 obj
 <<
-/BBox [ 0 0 339.2756 18 ] /Filter [ /FlateDecode ] /FormType 1 /Length 91 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 17 0 R>> >> 
+/AP <<
+/N 17 0 R
+>> /DA (/Helv 9 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx /Ff 0 
+  /MK <<
+/BG [ .968627 .980392 .988235 ]
+>> /MaxLen 100 /P 40 0 R /Rect [ 203 537.8898 542.2756 555.8898 ] /Subtype /Widget /T (user_ref) 
+  /TU (Reference allocated by the Originator) /Type /Annot /V ()
+>>
+endobj
+19 0 obj
+<< /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 9 0 R >>
+endobj
+20 0 obj
+<<
+/BBox [ 0 0 339.2756 18 ] /Filter [ /FlateDecode ] /FormType 1 /Length 91 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 19 0 R>> >> 
   /Subtype /Form /Type /XObject
 >>
 stream
 xú}Ã±	Ä@D—|™ò
 Œ›;VwSEå.+P3A#À0˙…„ßhΩÕS∏î»_=„}@(,%RÓÃBÃT]’®Œ{√éfyÿ◊Å∏˛Âä¬o7a∆Xºnd©endstream
-endobj
-19 0 obj
-<<
-/AP <<
-/N 18 0 R
->> /DA (/Helv 9 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx /Ff 0 
-  /MK <<
-/BG [ .968627 .980392 .988235 ]
->> /MaxLen 100 /P 38 0 R /Rect [ 203 525.8898 542.2756 543.8898 ] /Subtype /Widget /T (user_date) 
-  /TU (Date allocated by the Originator \(YYYY-MM-DD\)) /Type /Annot /V ()
->>
-endobj
-20 0 obj
-<< /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 7 0 R >>
 endobj
 21 0 obj
 <<
-/BBox [ 0 0 339.2756 18 ] /Filter [ /FlateDecode ] /FormType 1 /Length 91 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 20 0 R>> >> 
+/AP <<
+/N 20 0 R
+>> /DA (/Helv 9 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx /Ff 0 
+  /MK <<
+/BG [ .968627 .980392 .988235 ]
+>> /MaxLen 100 /P 40 0 R /Rect [ 203 513.8898 542.2756 531.8898 ] /Subtype /Widget /T (user_date) 
+  /TU (Date allocated by the Originator \(YYYY-MM-DD\)) /Type /Annot /V ()
+>>
+endobj
+22 0 obj
+<< /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 9 0 R >>
+endobj
+23 0 obj
+<<
+/BBox [ 0 0 339.2756 18 ] /Filter [ /FlateDecode ] /FormType 1 /Length 91 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 22 0 R>> >> 
   /Subtype /Form /Type /XObject
 >>
 stream
 xú}Ã±	Ä@D—|™ò
 Œ›;VwSEå.+P3A#À0˙…„ßhΩÕS∏î»_=„}@(,%RÓÃBÃT]’®Œ{√éfyÿ◊Å∏˛Âä¬o7a∆Xºnd©endstream
-endobj
-22 0 obj
-<<
-/AP <<
-/N 21 0 R
->> /DA (/Helv 9 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx /Ff 0 
-  /MK <<
-/BG [ .968627 .980392 .988235 ]
->> /MaxLen 100 /P 38 0 R /Rect [ 203 471.8898 542.2756 489.8898 ] /Subtype /Widget /T (originator) 
-  /TU (Requesting Customs administration, international organization or WCO Secretariat) /Type /Annot /V ()
->>
-endobj
-23 0 obj
-<< /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 7 0 R >>
 endobj
 24 0 obj
 <<
-/BBox [ 0 0 339.2756 18 ] /Filter [ /FlateDecode ] /FormType 1 /Length 91 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 23 0 R>> >> 
+/AP <<
+/N 23 0 R
+>> /DA (/Helv 9 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx /Ff 0 
+  /MK <<
+/BG [ .968627 .980392 .988235 ]
+>> /MaxLen 100 /P 40 0 R /Rect [ 203 459.8898 542.2756 477.8898 ] /Subtype /Widget /T (originator) 
+  /TU (Requesting Customs administration, international organization or WCO Secretariat) /Type /Annot /V ()
+>>
+endobj
+25 0 obj
+<< /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 9 0 R >>
+endobj
+26 0 obj
+<<
+/BBox [ 0 0 339.2756 18 ] /Filter [ /FlateDecode ] /FormType 1 /Length 91 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 25 0 R>> >> 
   /Subtype /Form /Type /XObject
 >>
 stream
 xú}Ã±	Ä@D—|™ò
 Œ›;VwSEå.+P3A#À0˙…„ßhΩÕS∏î»_=„}@(,%RÓÃBÃT]’®Œ{√éfyÿ◊Å∏˛Âä¬o7a∆Xºnd©endstream
-endobj
-25 0 obj
-<<
-/AP <<
-/N 24 0 R
->> /DA (/Helv 9 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx /Ff 0 
-  /MK <<
-/BG [ .968627 .980392 .988235 ]
->> /MaxLen 100 /P 38 0 R /Rect [ 203 447.8898 542.2756 465.8898 ] /Subtype /Widget /T (contact_person) 
-  /TU (Person in charge of this DMR) /Type /Annot /V ()
->>
-endobj
-26 0 obj
-<< /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 7 0 R >>
 endobj
 27 0 obj
 <<
-/BBox [ 0 0 339.2756 18 ] /Filter [ /FlateDecode ] /FormType 1 /Length 91 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 26 0 R>> >> 
+/AP <<
+/N 26 0 R
+>> /DA (/Helv 9 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx /Ff 0 
+  /MK <<
+/BG [ .968627 .980392 .988235 ]
+>> /MaxLen 100 /P 40 0 R /Rect [ 203 435.8898 542.2756 453.8898 ] /Subtype /Widget /T (contact_person) 
+  /TU (Person in charge of this DMR) /Type /Annot /V ()
+>>
+endobj
+28 0 obj
+<< /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 9 0 R >>
+endobj
+29 0 obj
+<<
+/BBox [ 0 0 339.2756 18 ] /Filter [ /FlateDecode ] /FormType 1 /Length 91 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 28 0 R>> >> 
   /Subtype /Form /Type /XObject
 >>
 stream
 xú}Ã±	Ä@D—|™ò
 Œ›;VwSEå.+P3A#À0˙…„ßhΩÕS∏î»_=„}@(,%RÓÃBÃT]’®Œ{√éfyÿ◊Å∏˛Âä¬o7a∆Xºnd©endstream
-endobj
-28 0 obj
-<<
-/AP <<
-/N 27 0 R
->> /DA (/Helv 9 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx /Ff 0 
-  /MK <<
-/BG [ .968627 .980392 .988235 ]
->> /MaxLen 100 /P 38 0 R /Rect [ 203 423.8898 542.2756 441.8898 ] /Subtype /Widget /T (email) 
-  /TU (E-mail address of the contact person) /Type /Annot /V ()
->>
-endobj
-29 0 obj
-<< /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 7 0 R >>
 endobj
 30 0 obj
 <<
-/BBox [ 0 0 339.2756 18 ] /Filter [ /FlateDecode ] /FormType 1 /Length 91 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 29 0 R>> >> 
+/AP <<
+/N 29 0 R
+>> /DA (/Helv 9 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx /Ff 0 
+  /MK <<
+/BG [ .968627 .980392 .988235 ]
+>> /MaxLen 100 /P 40 0 R /Rect [ 203 411.8898 542.2756 429.8898 ] /Subtype /Widget /T (email) 
+  /TU (E-mail address of the contact person) /Type /Annot /V ()
+>>
+endobj
+31 0 obj
+<< /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 9 0 R >>
+endobj
+32 0 obj
+<<
+/BBox [ 0 0 339.2756 18 ] /Filter [ /FlateDecode ] /FormType 1 /Length 91 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 31 0 R>> >> 
   /Subtype /Form /Type /XObject
 >>
 stream
 xú}Ã±	Ä@D—|™ò
 Œ›;VwSEå.+P3A#À0˙…„ßhΩÕS∏î»_=„}@(,%RÓÃBÃT]’®Œ{√éfyÿ◊Å∏˛Âä¬o7a∆Xºnd©endstream
 endobj
-31 0 obj
+33 0 obj
 <<
 /AP <<
-/N 30 0 R
+/N 32 0 R
 >> /DA (/Helv 9 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx /Ff 0 
   /MK <<
 /BG [ .968627 .980392 .988235 ]
->> /MaxLen 100 /P 38 0 R /Rect [ 203 399.8898 542.2756 417.8898 ] /Subtype /Widget /T (data_set) 
+>> /MaxLen 100 /P 40 0 R /Rect [ 203 387.8898 542.2756 405.8898 ] /Subtype /Widget /T (data_set) 
   /TU (Data set in which the DMR is to be used \(e.g. IM, EX, CRI\)) /Type /Annot /V ()
 >>
 endobj
-32 0 obj
-<< /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 7 0 R >>
+34 0 obj
+<< /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 9 0 R >>
 endobj
-33 0 obj
+35 0 obj
 <<
-/BBox [ 0 0 339.2756 30 ] /Filter [ /FlateDecode ] /FormType 1 /Length 92 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 32 0 R>> >> 
+/BBox [ 0 0 339.2756 30 ] /Filter [ /FlateDecode ] /FormType 1 /Length 92 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 34 0 R>> >> 
   /Subtype /Form /Type /XObject
 >>
 stream
@@ -256,42 +270,44 @@ NæŒ
 \Ö¯UÜsÂq(ÄåsÁ
 ‰rıuÊ lXùendstream
 endobj
-34 0 obj
+36 0 obj
 <<
 /AP <<
-/N 33 0 R
+/N 35 0 R
 >> /DA (/Helv 9 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx /Ff 4096 
   /MK <<
 /BG [ .968627 .980392 .988235 ]
->> /MaxLen 100 /P 38 0 R /Rect [ 203 363.8898 542.2756 393.8898 ] /Subtype /Widget /T (attached_documentation) 
+>> /MaxLen 100 /P 40 0 R /Rect [ 203 351.8898 542.2756 381.8898 ] /Subtype /Widget /T (attached_documentation) 
   /TU (Any documentation attached, such as a business model) /Type /Annot /V ()
 >>
 endobj
-35 0 obj
-<< /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 7 0 R >>
-endobj
-36 0 obj
-<<
-/BBox [ 0 0 489.2756 226.4898 ] /Filter [ /FlateDecode ] /FormType 1 /Length 103 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 35 0 R>> >> 
-  /Subtype /Form /Type /XObject
->>
-stream
-xúïÕ1É@D—~N1'Xº^º∂€†(R§ú “EÇä„GÅÍWOødèÆŒí!-ıjh3_ÖcdQ7K1´5j5™ˆ2FzoÓiÍÆ<Vlﬁ'ÛDÏ˜‰?Ø›ûÛÑ?÷πYendstream
-endobj
 37 0 obj
-<<
-/AP <<
-/N 36 0 R
->> /DA (/Helv 9 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx /Ff 4096 
-  /MK <<
-/BG [ .968627 .980392 .988235 ]
->> /MaxLen 100 /P 38 0 R /Rect [ 53 73 542.2756 299.4898 ] /Subtype /Widget /T (business_need) 
-  /TU (Business need / grounds for the DMR) /Type /Annot /V ()
->>
+<< /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 9 0 R >>
 endobj
 38 0 obj
 <<
-/Annots [ 10 0 R 13 0 R 16 0 R 19 0 R 22 0 R 25 0 R 28 0 R 31 0 R 34 0 R 37 0 R ] /Contents 43 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 42 0 R /Resources <<
+/BBox [ 0 0 489.2756 214.4898 ] /Filter [ /FlateDecode ] /FormType 1 /Length 103 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 37 0 R>> >> 
+  /Subtype /Form /Type /XObject
+>>
+stream
+xúïÕ±AD—|™ò
+€ª^€)'Dt Q>∫.˙—”o5sZ∞UJ/€õ÷ù€B·»jÓ%Ó™©Í4md≈ÏÂa‹ûx·tˇÒº.ƒ˜ò|‡·æª‚ÜÀ∫‡’%Sendstream
+endobj
+39 0 obj
+<<
+/AP <<
+/N 38 0 R
+>> /DA (/Helv 9 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx /Ff 4096 
+  /MK <<
+/BG [ .968627 .980392 .988235 ]
+>> /MaxLen 100 /P 40 0 R /Rect [ 53 73 542.2756 287.4898 ] /Subtype /Widget /T (business_need) 
+  /TU (Business need / grounds for the DMR) /Type /Annot /V ()
+>>
+endobj
+40 0 obj
+<<
+/Annots [ 6 0 R 7 0 R 12 0 R 15 0 R 18 0 R 21 0 R 24 0 R 27 0 R 30 0 R 33 0 R 
+  36 0 R 39 0 R ] /Contents 47 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 46 0 R /Resources <<
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ] /XObject <<
 /FormXob.2194be327d7d876c99cf3f9142ac7bfd 3 0 R
 >>
@@ -301,61 +317,75 @@ endobj
 >> /Type /Page
 >>
 endobj
-39 0 obj
-<<
-/Contents 44 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 42 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ] /XObject <<
-/FormXob.2194be327d7d876c99cf3f9142ac7bfd 3 0 R
->>
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
->>
-endobj
-40 0 obj
-<<
-/AcroForm 45 0 R /PageMode /UseNone /Pages 42 0 R /Type /Catalog
->>
-endobj
 41 0 obj
 <<
-/Author (World Customs Organization) /CreationDate (D:20261210120728+01'00') /Creator (anonymous) /Keywords () /ModDate (D:20261210120728+01'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (DMR form, common to all types of request) /Title (WCO Data Model - Data Maintenance Request \(DMR\) Form) /Trapped /False
+/A <<
+/S /URI /Type /Action /URI (https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/facilitation/instruments-and-tools/tools/data-model/datamodel_maintenance_procedure.pdf?la=en)
+>> /Border [ 0 0 0 ] /Rect [ 191.712 363.6898 350.9085 373.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 42 0 obj
 <<
-/Count 2 /Kids [ 38 0 R 39 0 R ] /Type /Pages
+/A <<
+/S /URI /Type /Action /URI (https://www.wcoomd.org/datamodel)
+>> /Border [ 0 0 0 ] /Rect [ 50 352.6898 159.1145 362.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 43 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 1484
+/Annots [ 41 0 R 42 0 R ] /Contents 48 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 46 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ] /XObject <<
+/FormXob.2194be327d7d876c99cf3f9142ac7bfd 3 0 R
 >>
-stream
-GauHL9lK&M&A@sBbg?_p7O09PC+ns$S$p*:l"45.LKnM,/?::`%S>DGd2u^l?e-R\eA2J\J/mo!BAT+:_\lAY+9:-ncY@uS$b3jC5T)+R5XQ1$iWHi#bT:CR%2p`<&tVE(5TE^c,\[<_4hJASVZ'LI$);4E7*adScBD@@Bpu1!.]";P=hJ#$E33apB:YC-4%Y:mHk7?U6uX8W^f/7'KKNgFJ1:Bsg-s-t6!0?YLssZLU5&L:m614]!<*#?FBrYc:4oVtE).F[TN>OjEJrD=_;[+MS9p:tOGNIp76k;o`dr[;T4aBBf[!M!0hPXd2+1k@=<*18B,,f_&^"c4;BW>0:08>"jUD;A)A5uc3e/Fhrc6:SnOk7g<gLn%Ot&i/DhE`K&+/=l'QciO8ttHo3ooK]rk)m4*'?0]S]hpBWFlQ/.Y9VdJYYlYC$9sb-'KT;QU1hWdkL0V$pu]SX7IP`:%@Q]5?L.qH74Ar&:>&JituA./G'A$5cNqe-R<CT4.8!ns.]7Z!4uOfV>J!Cgk`=#2"qu,.Wbr6NNan;at50LdeaEVEn>a+acn7[M^jM1_=@p%]3:Mc^Uh$u#\9OY5OL>0l^VWe]^U.H:)E-FBOG2Y2+[DiB4>bfRuK>/<!D>DgX`<nFJW"@DVE0HBg-#:&+fCJ1QVg7Q7A4rRjS8q28UG:G>RN*e@&\XBk#Aa_o>YZ>8@Qe+2)H,#KNGj1[(V`V$!j8@#!d_Oc`$qc9<;qBO;N@Vd),Zrg30iHmI%P%LfMeTZV4)`jeZP//#d.+A!e<!W1Jjg'T@oKLMX9Gi5FkmX.L?s"u\c(`DkXp]nuD$bo=W%?=K'!(#WI^b-5F$_0RXRO4O9n\tVH+G,`.=0hX=*(KH)*"GFOEu64n(Yo`P,qt5V(BQsD+HV:a+g<mD#TPD1NPK31nTTo2QPaEU`^K;53rrZ+1c;r9le9-ig=p[nhpeU!^-?iaGGZo`jZDfcm"HYZDtXC1M:i9soGFk_eIdPp$2AhAWUWF)!T0/C:1atoBWP6u@V!:](tnKj3>"_ERZH@86car5G^;^J)N:Q5(<"O2B8^Y*FCP0VM6EQc0A\TA"Zi66HIks<a_Zt4QZM"_/W>a'X`muR.^Ts*@Le`$(qiq[IDP5X!cK.ZKS75GIbG/Kpjb^"F'&Nk1?O$F2(3l!mapiY4).#rBgGoefrh\r^:_1n^OT3neMd0NYZ+H!]Z_:[r!qb($GAg%4F+.c3l?>\&5'@ZeIHX%^NNWugpPoHe&:$LVROQSZPu2aKrdOOmK,9]8rN\_?('_]5.07QoENQ1E`kPJj#^5:qWtuic8OEg<Ec$H*?+5kpLb`CEUf&'kSLefYY?jtg,u_D*+kj]al[NrZMj+?MPAoLDYrgpgO+I#;Yan%V:fQb%TEjXdNNJgjn]n)_G&i*'bB#t=dpmrX0$NU[W#jdWQN!1@/MYX0,L\*q;Eql;T`^'j);4gTO'?hF9#qQ!Z3="!W~>endstream
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
 endobj
 44 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 1735
+/AcroForm 49 0 R /PageMode /UseNone /Pages 46 0 R /Type /Catalog
 >>
-stream
-Gau1/gMZ%0&;KZP'Q`Li*(Ha&;m3cPP!sn5dq%;&#4N'Rd5&=sk`E1#/c+r?Fg?Bgj*2.YLn,.@TDA7\,@PQ,!F5VaF+DFG>hi`&"@c>*'N#_G#1oX,Et:c9)<FcW7c69<";li$'LJ>a/oIK-^W?d+32.)SOrt'o0_"*NMPol!_N_8aQqS1'P.cWWSL(X7,37?9OR)_9mfK5D)\E.-\e2bBW75.(CSfO%&.)VaJuHsZb+X<-pBXe%^qTmIms2n[AqV`-)3"QHd0I:t"3AAt5Wh;_:BSXma%njW#e]eeZ61g#(<jUi*[60uYJ/3<9+PH_4[0"$X32*S[9_Q!^pIpGO2AJuNb5o5l`S`DG6Gc^.YqY"caXQU$>.;o<\p!j5:Bj7Q#&[b=/JhHRQ-s"9L&/'fUnGK&:(*C#E^#NI0^et\W+ZL_6]r4TG'p'?B=Ife@>WLfP1R(q+_K!5Z('X9W]EOe?'/WcmJjed)&%s_nlqSc(\HIeE)Hl!<dbMWq5Lc'5olopGt2-J_t@okPY[+CBS+9Pcs`fgMZ]!%dtR).?+-tCQTApJ]Wt9f@T![poIEh6gp]n_KK^#`NFSgP0t+Get#^45:4<cPSB%'_UY"b$EYQugFY8MF-IjsKltPCKq(6cgi4<=s0#/N+.o6d6J>0+.Pi!U_Q8;f1Mc!ZR<e4WQsDGaNrug;iB=tK#n<%6VCf?#:!-d=`3G]N\O1R[JoUhTl07I1mdC#<C)boSbX^kI+<,>Ya<l?TV!FNVj<'g@:jfiWjp&5goAP[VO*o(b04GDBb@Ji@MV,TTW@4-r$CE9W0d>d'V^:<a.$qpC7WRuKrGNT\pV2RBm_9F*ZMt4er,D[scF;L,dPXP(ro\REo/@1?Q`dZ/?rUsrpanC185I09eWkc+]\ndI.X(R6q95kA>69[H0=WWIQf17MR;62%/de;3.OP:Z$:J=4WWiTlJQ+'K`'<A(Jc3'G[JQu:c$nWVieAnubgA'6gs*BCK2dc+-Ip%QPO_IkM@F-*=DVBjQ!PDpG0k9)T0]O#%&/8s``1+J?]+/0O%g?5FQoXU?JBF':<,VS=5^g5R.ur'Z/o3M`qq)P&"dTG]KXZ0a:;]D3nYkA.N,H9;-`FAGJ(BEN]%Pfk1@:Y_J?J`)o'p/)P(iUA"^@mfO#P[;qYh@j7Wsbk-VRBR>H1>:3JtYd<i`=Tm>'[FLQGr\GeC:iT'>#%)M><)m5RT4B_J/AYRNUY-2_]4q:'bQtMq'CV_H$buh/o`g<b\nEKquiT2<F>\fYr'DdM_EgUs,[O0hKDj0nOG_5</rQuGtcZfMJN#+K-biY,O%dl/9(&-H3Yi<]LDTe*kWWo+4nI1ch#*X`VKsb8?':oXu(sk(La:c*@7$3:GS8"D;\CtEd^HLgNS"g8^ek%`4.T1-]2C[XVLt$!7J&-C3(Q^,W-k^qFQ1NQ?JKD+qilp9<?=mCdj3/^qhg&,6F/b]i!)^\f,-eU:<]#cX45+dn/kP/fX2=9)Qn''GA>(R&V9G5fBt[dg$o>?!;I[15RToMAaEYi_@'OFIh(CilE[d1*lLppH4A1>:/AGYXlj(0/1UF-<id5_bbSQI:BPWPQ=*hn37u+APY2;ALht'D9:sK4;jV=9+KkV(*Z7kq.UT-Vs^;KeYqlr'$Ism0MbS)7%\tQW_2&K;dd@4GOg)?OQIFM>tZD8L2mlQ_(q1<RXJ@2e4'O_e:/,mgl%`IcAd^]@(rrJ.#,k_~>endstream
 endobj
 45 0 obj
+<<
+/Author (World Customs Organization) /CreationDate (D:20261210121640+01'00') /Creator (anonymous) /Keywords () /ModDate (D:20261210121640+01'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (DMR form, common to all types of request) /Title (WCO Data Model - Data Maintenance Request \(DMR\) Form) /Trapped /False
+>>
+endobj
+46 0 obj
+<<
+/Count 2 /Kids [ 40 0 R 43 0 R ] /Type /Pages
+>>
+endobj
+47 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 1644
+>>
+stream
+GauHL95iiK&AJ$Cbg@B*N;/Xe]sRZ->G+9*ZS's!0!n%$lq4'@dPb"q`tstN=`M*R(TS;PEhJ1Do6p5gN%cN=!,hcP28G\!>[:jT"D/%W$o+.J$L_VkLC)7i7Z&rhF5RA#.7RI+B2I*AX)%%d5O9@%S?oc#,V@J#91>!+`I]^_b_Rguq4`OdG4KY$=imD#*/VrFU0M5\!b)J\#m%tX:9X`-N#-Hr.Equ>4;X+ASc)\#ds!`p&:FQR)kaEXD%-UUZDo$0Y*B7(!2gkrb(j%Pq\*QXd:*05A""#?-l":-"Pir4_2,mE@N(%bDb\`s)+Pt6ic%r7V[:3CF--RAm<(fXDm-;M@*t(',LQT4TSU`>*V_:?KH$mb:e$m?_-Q@Xgdc&PY6IaGjQ21Vl>[o@oD"60EH\SAY]_p7.*%H!5e0G6Muh'W7PTfZ:6LI>4dUbC7TnS&aTXX-Mi/6-h=BbB4\.e2p.tkm_+C8P%oEoRR33q$cLQWV%h'#4,!lQCJf%3Be4gE-SFQS,`mOkIO[?j11!CMEBu9Tl;/3mW!gL_Je:;NI6&^*?7ce/e_";9OM]DW=][l'=L=W43g.Tm3L39>EK!8.Wd&JQYbZ/4uQf-u64-&ioV?F(r#s,m"&_)$4e5]K(l0KFYQLtd#_V2Rheh*Ls]S'[Z.]ekeSIR03k&DL0WSaf/ecfoV:tfAW.hcI?ef_J?4fbFVX@g!p?JN9sknMXqPVQA8Lg[YhnGCsEW9b/@VOf<ipftt7)H#b4?5cg5mmAV[)ucW?Vh0"o#-\<%.[47p<bJN*[BkSX*jg]#q82C,.RBOn:SZuR)FX"g2f4i5;H6M-m6aiTDObHZIj'!=Tsd^I2DG1@&YOR@ZeS/Yaa'^JL)6B4m<7\)NiQ%^=\![B15lG!pMocoFLCI>:==7gdWa6>V([WaPlAD;342RXR6h>j4meb23tPOnc2r/BomioQH.E]^jpBB[QL10"$&86,aH0pT7/)\KQ[H';G+"8PP?h1=8GE3nQ\!3%P<t.q#;/C'/"<F:Sdu7BON-2!+[:`Lrnh\9;uYih;WAB<rYGVb3tOs8(C8e(o`XuOhaS_-5lAkW(J>1EST6!#3&q)t?>+/""<YHqqYDqZDe`6&)pB_>:+s#3:Wk`a0eWHr]j>A_p6\BH+WE4!(aWhQgC'"#Nt(7*\(1[b"B[2;XVhj`P+@.Y3UVtR@DqsBj84#r)A*q5c=gOtd)ajQcB%Z3YJR7%f^N_k?U2Z']kq3mFQoHBr>:,;<iUO.i/Z@)k]#+!ZglbfWRWCs_A+Vmh3cVTj7TY4`6dZKZ$s;FmtFK)V'ap_=6r'fdl9WT-"A7h<pbN$BL"*462ERh0<Ar<I!9XU$/-*DVMo;@1n[RBMg"s)Mah;m\&t+0?9=Op3?#9Xg1mZ\"M]%V*Scq8p=$t0WPWPC=3]S.Q!2<;A.^G&>q,#<e@3u)3m=Kc9'RhO*6EL!f^17eC%F@a)NCjXo1Jlsf<''WXt3'fo]bEWA7/Z*PJa7i8CGMO9u)2^l98V&YPWq!N6"^k[&_[#IVn@N^=Q/HN*p)N;pio_LTmK8T*E_%1%VUAMC.`?CgC&XgPl`Pp2K>`dceGLBB%O.k8RuNr1H]U*)jN%pd$MIi0Z60Duh<c!07J+1B~>endstream
+endobj
+48 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 1902
+>>
+stream
+Gau1/gMYb*&;KZP'Q]ZV#t%V?WE7iEM?',?PBs\Ii#>joASrgA+_?#4fS<gqQ=TfY`cVm/Luf63TD<)t&IDj\5hp!M!*o6Vig'S<clW9sLdD&b\EW`oH6gMUb%&MN_8d+A"@Z0-5uR>-DNuigWZe)^AjbP)0FcJZ%$ESF7c#O?N:J56N`*Af]uOIH-*g9T'\#=.k6FlB!Fj]>.0[Z&R$%GkAoAg";W_IW,;4R$Y5S)&34ZbQ!il@[5616",j-JWUajV<o`'[F41dZ\j:a2B5+jT;+V*Gp@uh`>o3UY_o&I]@"o-;32"ZF^[2_C)&>@#Q@R+ID4/0-kMd$OA\Wd7GWl+(7[YoLh;XI1K+H2P>6ktnj<3j`@)@NdsN0GsgMV$NJFqE7UZa^cF0k^T_G<H$$DlGHX^(Z>8h'+V)&7acY,&a=!duK$?.A^S*[M)L#%MTSW'i5n.0OfRlLj=YV5q&g5)$Wr'6U6cfJV&VF&E<AU4<)f3]3Yf.prfUo`Ri,dEdHtm@LBuF/^p'B#YEbVe0_.saVV583r*gh!4g6[E5ITs=Xd5cIWrH=>WiKj4+TWi*]kQ^[T6CEo=&\ug1'#`X&M%r;!Ko1b%WREH9`p3<`5dJ&fR8GPTb"_3oS^Vc7qK&(mFg*f'1<7'WhPe(=B2,=SN60##`^IZ/9*SHUhOgbq!cNYS@I/"3a>MONb8?jK]LL4$c_[1!t'd[W$i7an,,qoD/@`q=XD-[\%7tb$G,%OK1Z*p7!0fHmFf')PKHTd<_0qe.21Bf).[fOjKgr"RnNT$*TZ5*jj.%aXa3==7/[,$NY#'#WGtu.M$GC9O>hjPOLX5NW!JgEHo_*Vn<Z>o7+!Zp&)G)3B6]HXuH8dI?X9T.[pX^Jk^$q_8_PgOk;4kZ58NC^2[4#hC^j=n3tn[!A.WT_RS:\C2,4u(uT*O95,mC-3@!^A6B5P(_Cp%8nYf$s15CHp?-2Ges1U+IMRbU("\UM#Bu=!Xj9FOUfoT4WQ'CNP^fc?lq3NX:F__;D,s-&/[W1c=3t,q#$F8JjuO1L5:t)I,h9b")V7W)HYpW:3?8/=?@hu0NCdHE(gF^3DR+%eoZ=?b`gcRObBuP:K:T,C?8r%YVHOhcn4m"6mbh\dc2>/ZRE3Nef@k.RQc2Ibm5Pq[mEI;Bkcrj?58Nr!k^;*mR?(o7DC7M[m-$SH0Jt%k-G$hd1V!7,#$4TEK2VnsUTV/idYN"u:DoLqWSlq8me4OursU6bi5W4`8EaZef-2"e?<6RciNK<*-RaX&4;16O,KAqrdOj1AFCW'Wg4/,m[Zg?=WoD-&Ul_Te>)9IfJ(*2iSOLTYIQ%=7IUDbbq=.Y=)45+n#&\t/E,&otgTOGQaNm+P@)crMVm\?kR7]E`[*6QWDm9,tT(M%8;2"bGU`)&t;Q]mE.I&"3e7B;C.7=LZOD-R(;mRP\Id<$0p9gh7gcj]Zj,K1@C_<(R,'@NNFXNc3/<bIMg.*,9)b07P2HlMA1,T`VZkWQSXV-ak[7*,Tq+RT$Dq>$-R*Vju6qt'$[X1$q,3(]QUhX)F?$`6q9Vus5gQrDZQUkoU0(EBL*TjXGgJqe[Xk=.1dpXkgD2an0B$2\pLU'(Rl]*\:OB:&!cXKRbD3[@'5p;pe4iG"[LB9Ss;2ca7]k"1AZtn+0K]![Z_Yj+j2;(Ug8)Ka3oe,JAD2dkj<1$(sTh+S%CP-i)DF@q%[R5dr38E78KR7SAPEO[e\PEYpGP;U9#k!sfCX:oS[D7Q4>.#$fEq/lu_RBl?cf\u5-rm'6l0Q8N4P[ZTf=Ce+Q,TL;^$HWqdX=&)Y)&o95qLl2SfX]HDbK8/Ki+JXL'uK*9dd0RPd!7CqkA2([T!2nBAdjoYe(%>X;.CqGbeL4'@-eXgNp5J"8)QtON)p^~>endstream
+endobj
+49 0 obj
 <<
 /DA (/Helv 0 Tf 0 g) /DR << /Encoding
 <<
 /RLAFencoding
-7 0 R
+9 0 R
 >>
-/Font << /Helv 8 0 R >>
->> /Fields [ 10 0 R 13 0 R 16 0 R 19 0 R 22 0 R 25 0 R 28 0 R 31 0 R 34 0 R 37 0 R ]
+/Font << /Helv 10 0 R >>
+>> /Fields [ 12 0 R 15 0 R 18 0 R 21 0 R 24 0 R 27 0 R 30 0 R 33 0 R 36 0 R 39 0 R ]
 >>
 endobj
 xref
-0 46
+0 50
 0000000000 65535 f 
 0000000061 00000 n 
 0000000112 00000 n 
@@ -363,55 +393,59 @@ xref
 0000008129 00000 n 
 0000017233 00000 n 
 0000017345 00000 n 
-0000017460 00000 n 
-0000018782 00000 n 
-0000018880 00000 n 
-0000019202 00000 n 
-0000019481 00000 n 
-0000019580 00000 n 
-0000019904 00000 n 
-0000020200 00000 n 
-0000020299 00000 n 
-0000020622 00000 n 
-0000020921 00000 n 
-0000021020 00000 n 
-0000021343 00000 n 
-0000021653 00000 n 
-0000021752 00000 n 
-0000022075 00000 n 
-0000022419 00000 n 
-0000022518 00000 n 
-0000022841 00000 n 
-0000023137 00000 n 
-0000023236 00000 n 
-0000023559 00000 n 
-0000023854 00000 n 
-0000023953 00000 n 
-0000024276 00000 n 
-0000024598 00000 n 
-0000024697 00000 n 
-0000025021 00000 n 
-0000025352 00000 n 
-0000025451 00000 n 
-0000025793 00000 n 
-0000026091 00000 n 
-0000026442 00000 n 
-0000026711 00000 n 
-0000026798 00000 n 
-0000027152 00000 n 
-0000027220 00000 n 
-0000028796 00000 n 
-0000030623 00000 n 
+0000017649 00000 n 
+0000017832 00000 n 
+0000017947 00000 n 
+0000019269 00000 n 
+0000019368 00000 n 
+0000019692 00000 n 
+0000019972 00000 n 
+0000020071 00000 n 
+0000020395 00000 n 
+0000020691 00000 n 
+0000020790 00000 n 
+0000021113 00000 n 
+0000021412 00000 n 
+0000021511 00000 n 
+0000021834 00000 n 
+0000022144 00000 n 
+0000022243 00000 n 
+0000022566 00000 n 
+0000022910 00000 n 
+0000023009 00000 n 
+0000023332 00000 n 
+0000023628 00000 n 
+0000023727 00000 n 
+0000024050 00000 n 
+0000024345 00000 n 
+0000024444 00000 n 
+0000024767 00000 n 
+0000025089 00000 n 
+0000025188 00000 n 
+0000025512 00000 n 
+0000025843 00000 n 
+0000025942 00000 n 
+0000026284 00000 n 
+0000026582 00000 n 
+0000026948 00000 n 
+0000027253 00000 n 
+0000027432 00000 n 
+0000027727 00000 n 
+0000027814 00000 n 
+0000028168 00000 n 
+0000028236 00000 n 
+0000029972 00000 n 
+0000031966 00000 n 
 trailer
 <<
 /ID 
-[<06b5d5d889f446e413b45cb3bbc79fa7><06b5d5d889f446e413b45cb3bbc79fa7>]
+[<5fa0bb336087e286813cfa01f7940ed4><5fa0bb336087e286813cfa01f7940ed4>]
 % ReportLab generated PDF document -- digest (opensource)
 
-/Info 41 0 R
-/Root 40 0 R
-/Size 46
+/Info 45 0 R
+/Root 44 0 R
+/Size 50
 >>
 startxref
-30818
+32162
 %%EOF
